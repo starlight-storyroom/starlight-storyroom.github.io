@@ -12,16 +12,6 @@
 <link rel="icon" href="mark.jpg">
 <meta name="google-site-verification" content="n2rhadRCQSI6TOIy5Ejse578xTlNPtKTq_XJ2ymb8tE" />
 <style>
-/*
-  What this page could be, three things unlike one another:
-  1. a clean white editorial page with fine hairlines and numbered entries
-  2. a warm walnut shelf with brass labels
-  3. a navy night sky with gold stars
-  Chosen: the first — a quiet editorial page. Ground is warm off-white paper (#f6f5f1),
-  entries sit on plain white sheets, numbers in navy serif, and one accent navy carries
-  selection and the main action. Tapping an entry opens a detail sheet on the same paper.
-  Dark mode is the same sheet with the lights down.
-*/
 :root {
   --ground: #f6f5f1;
   --paper: #ffffff;
@@ -70,8 +60,6 @@ main {
   margin: 0 auto;
   padding: 20px 20px calc(60px + env(safe-area-inset-bottom));
 }
-
-/* masthead */
 .masthead {
   display: flex;
   align-items: center;
@@ -114,8 +102,6 @@ main {
 }
 .yt:active { transform: scale(.97); }
 .yt svg { width: 15px; height: 15px; }
-
-/* statement */
 .statement {
   margin: 44px 0 0;
   font-family: Hahmlet, serif;
@@ -127,8 +113,6 @@ main {
 }
 .statement em { font-style: normal; color: var(--accent); }
 .about { margin: 14px 0 0; color: var(--quiet); font-size: 14.5px; max-width: 42ch; }
-
-/* tabs */
 nav.tabs {
   position: sticky;
   top: 0;
@@ -175,7 +159,6 @@ nav.tabs::-webkit-scrollbar { display: none; }
   box-shadow: 0 0 0 2px var(--accent);
 }
 .hairline { height: 1px; background: var(--hair); margin: 0 -20px; }
-
 .panel { padding-top: 26px; }
 .panel[hidden] { display: none; }
 .panel-head { margin: 0 0 18px; }
@@ -187,8 +170,6 @@ nav.tabs::-webkit-scrollbar { display: none; }
   letter-spacing: -0.01em;
 }
 .panel-head p { margin: 0; color: var(--quiet); font-size: 14px; }
-
-/* entries */
 ol.entries { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .entry {
   display: flex;
@@ -237,8 +218,6 @@ ol.entries { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; 
   font-weight: 600;
   color: var(--accent);
 }
-
-/* 물건 공고 */
 .notice {
   background: var(--paper);
   border-radius: 18px;
@@ -283,7 +262,6 @@ ol.entries { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; 
 }
 .del:active { transform: scale(.94); background: var(--fill); }
 .del svg { width: 17px; height: 17px; }
-
 .empty {
   background: var(--paper);
   border-radius: 18px;
@@ -292,7 +270,6 @@ ol.entries { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; 
 }
 .empty .k { margin: 0 0 6px; font-family: Hahmlet, serif; font-size: 17px; font-weight: 600; }
 .empty p { margin: 0 auto; max-width: 34ch; color: var(--quiet); font-size: 14px; }
-
 .board-form { margin-top: 12px; background: var(--paper); border-radius: 18px; padding: 18px; }
 .board-form h3 { margin: 0 0 14px; font-family: Hahmlet, serif; font-size: 17px; font-weight: 600; }
 .field { margin-bottom: 12px; }
@@ -344,8 +321,6 @@ ol.entries { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; 
   text-decoration: underline;
   text-underline-offset: 3px;
 }
-
-/* detail sheet */
 .backdrop {
   position: fixed;
   inset: 0;
@@ -458,14 +433,11 @@ ol.entries { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; 
 .btn svg { width: 15px; height: 15px; }
 .saved-note { margin: 10px 2px 0; font-size: 12.5px; color: var(--quiet); }
 .edited-flag { color: var(--gold); font-weight: 600; }
-
-/* edit form inside sheet */
 .edit-panel { margin-top: 10px; }
 .edit-panel[hidden] { display: none; }
 .edit-panel .field label { color: var(--text); font-size: 13px; }
 .edit-row { display: flex; gap: 8px; margin-top: 4px; }
 .edit-row .btn { flex: 1; }
-
 footer {
   margin-top: 40px;
   padding-top: 18px;
@@ -473,7 +445,6 @@ footer {
   color: var(--quiet);
   font-size: 12.5px;
 }
-
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
@@ -500,7 +471,7 @@ footer {
   </header>
 
   <p class="statement">좋은 <em>이야기</em>를 고르고,<br>실제로 쓰는 <em>물건</em>을 소개합니다.</p>
-  <p class="about">예술과 철학, 삶의 교훈을 이야기로 전하는 채널 <b>별빛 이야기방</b>의 추천 선반입니다. 직접 하고, 읽고, 본 것 중 오래 남는 것만 골랐어요.</p>
+  <p class="about">예술과 철학, 삶의 교훈을 이야기로 전하는 채널 <b>별빛 이야기방</b>의 추천 선반입니다. 직접 하고, 읽고, 본 것 중 오래 남는 것만 골랐어요. <b>카드를 누르면</b> 이야기·시대적 배경·교훈·추천 이유까지 자세히 열립니다.</p>
 
   <nav class="tabs" role="tablist" aria-label="선반 고르기">
     <button class="tab" role="tab" id="tab-games" aria-controls="panel-games" aria-selected="true">스토리 게임<span class="n">8</span></button>
@@ -515,8 +486,8 @@ footer {
       <h2>스토리 게임</h2>
       <p>이야기가 본체인 게임 여덟 편. <b>카드를 누르면</b> 더 자세한 이야기가 열립니다.</p>
     </div>
-    <ol class="entries" id="games-list">
-      <li><article class="entry" role="button" tabindex="0" data-game="rdr2" aria-label="레드 데드 리뎀션 2 자세히 보기">
+    <ol class="entries">
+      <li><article class="entry" role="button" tabindex="0" data-work="rdr2" aria-label="레드 데드 리뎀션 2 자세히 보기">
         <div class="idx">01</div>
         <div class="body">
           <p class="meta">2018 · Rockstar Games · 액션 어드벤처</p>
@@ -526,7 +497,7 @@ footer {
           <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry" role="button" tabindex="0" data-game="witcher3" aria-label="더 위쳐 3: 와일드 헌트 자세히 보기">
+      <li><article class="entry" role="button" tabindex="0" data-work="witcher3" aria-label="더 위쳐 3: 와일드 헌트 자세히 보기">
         <div class="idx">02</div>
         <div class="body">
           <p class="meta">2015 · CD 프로젝트 레드 · RPG</p>
@@ -536,7 +507,7 @@ footer {
           <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry" role="button" tabindex="0" data-game="tlou" aria-label="라스트 오브 어스 자세히 보기">
+      <li><article class="entry" role="button" tabindex="0" data-work="tlou" aria-label="라스트 오브 어스 자세히 보기">
         <div class="idx">03</div>
         <div class="body">
           <p class="meta">2013 · 너티 독 · 액션 어드벤처</p>
@@ -546,7 +517,7 @@ footer {
           <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry" role="button" tabindex="0" data-game="ghost" aria-label="고스트 오브 쓰시마 자세히 보기">
+      <li><article class="entry" role="button" tabindex="0" data-work="ghost" aria-label="고스트 오브 쓰시마 자세히 보기">
         <div class="idx">04</div>
         <div class="body">
           <p class="meta">2020 · 서커 펀치 · 오픈 월드 액션</p>
@@ -556,7 +527,7 @@ footer {
           <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry" role="button" tabindex="0" data-game="disco" aria-label="디스코 엘리시움 자세히 보기">
+      <li><article class="entry" role="button" tabindex="0" data-work="disco" aria-label="디스코 엘리시움 자세히 보기">
         <div class="idx">05</div>
         <div class="body">
           <p class="meta">2019 · ZA/UM · RPG 수사극</p>
@@ -566,7 +537,7 @@ footer {
           <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry" role="button" tabindex="0" data-game="nier" aria-label="니어: 오토마타 자세히 보기">
+      <li><article class="entry" role="button" tabindex="0" data-work="nier" aria-label="니어: 오토마타 자세히 보기">
         <div class="idx">06</div>
         <div class="body">
           <p class="meta">2017 · 플래티넘게임즈 · 액션 RPG</p>
@@ -576,7 +547,7 @@ footer {
           <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry" role="button" tabindex="0" data-game="plague" aria-label="플레이그 테일: 이노센스 자세히 보기">
+      <li><article class="entry" role="button" tabindex="0" data-work="plague" aria-label="플레이그 테일: 이노센스 자세히 보기">
         <div class="idx">07</div>
         <div class="body">
           <p class="meta">2019 · 아소보 스튜디오 · 어드벤처</p>
@@ -586,7 +557,7 @@ footer {
           <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry" role="button" tabindex="0" data-game="hollow" aria-label="할로우 나이트 자세히 보기">
+      <li><article class="entry" role="button" tabindex="0" data-work="hollow" aria-label="할로우 나이트 자세히 보기">
         <div class="idx">08</div>
         <div class="body">
           <p class="meta">2017 · 팀 체리 · 2D 액션 어드벤처</p>
@@ -602,70 +573,77 @@ footer {
   <section class="panel" id="panel-books" role="tabpanel" aria-labelledby="tab-books" hidden>
     <div class="panel-head">
       <h2>책</h2>
-      <p>자라면서 한 번씩 다시 펴게 되는 책 일곱 권. 한 문장으로 남는 책들입니다.</p>
+      <p>자라면서 한 번씩 다시 펴게 되는 책 일곱 권. <b>카드를 누르면</b> 더 자세한 이야기가 열립니다.</p>
     </div>
     <ol class="entries">
-      <li><article class="entry">
+      <li><article class="entry" role="button" tabindex="0" data-work="tears" aria-label="눈물을 마시는 새 자세히 보기">
         <div class="idx">01</div>
         <div class="body">
           <p class="meta">이영도 · 장편 판타지</p>
           <h3>눈물을 마시는 새</h3>
           <p class="pitch">케이건 드라카, '눈물을 마시는 새'라는 이름을 품은 이영도의 대서사.</p>
           <p class="note-line">채널 첫 영상의 주인공이 태어난 책입니다.</p>
+          <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry">
+      <li><article class="entry" role="button" tabindex="0" data-work="demian" aria-label="데미안 자세히 보기">
         <div class="idx">02</div>
         <div class="body">
           <p class="meta">1919 · 헤르만 헤세 · 장편소설</p>
           <h3>데미안</h3>
           <p class="pitch">자신 안의 어둠을 마주하고 알을 깨고 나오려는 한 청춘의 이야기.</p>
           <p class="note-line">"알을 깨고 나오려는 새" 그 문장으로 유명하죠.</p>
+          <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry">
+      <li><article class="entry" role="button" tabindex="0" data-work="prince" aria-label="어린 왕자 자세히 보기">
         <div class="idx">03</div>
         <div class="body">
           <p class="meta">1943 · 생텍쥐페리 · 동화 소설</p>
           <h3>어린 왕자</h3>
           <p class="pitch">사막에 떨어진 비행사가 별에서 온 어린 왕자를 만나며 다시 보는 어른의 세계.</p>
           <p class="note-line">어른이 되어 다시 읽으면 처음과 다른 책입니다.</p>
+          <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry">
+      <li><article class="entry" role="button" tabindex="0" data-work="lightness" aria-label="참을 수 없는 존재의 가벼움 자세히 보기">
         <div class="idx">04</div>
         <div class="body">
           <p class="meta">1984 · 밀란 쿤데라 · 장편소설</p>
           <h3>참을 수 없는 존재의 가벼움</h3>
           <p class="pitch">사랑과 혁명, 가벼움과 무거움 사이에서 흔들리는 네 사람의 이야기.</p>
           <p class="note-line">삶의 무게를 철학처럼, 소설처럼 읽게 합니다.</p>
+          <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry">
+      <li><article class="entry" role="button" tabindex="0" data-work="stranger" aria-label="이방인 자세히 보기">
         <div class="idx">05</div>
         <div class="body">
           <p class="meta">1942 · 알베르 카뮈 · 장편소설</p>
           <h3>이방인</h3>
           <p class="pitch">태양 아래 벌어진 사건 이후, 세상의 규칙과 어긋난 한 남자의 이야기.</p>
           <p class="note-line">"오늘, 엄마가 죽었다."로 시작하는 그 책입니다.</p>
+          <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry">
+      <li><article class="entry" role="button" tabindex="0" data-work="alchemist" aria-label="연금술사 자세히 보기">
         <div class="idx">06</div>
         <div class="body">
           <p class="meta">1988 · 파울로 코엘료 · 장편소설</p>
           <h3>연금술사</h3>
           <p class="pitch">양치기 소년 산티아고가 보물을 찾아 떠나는 여행.</p>
           <p class="note-line">'자기만의 전설'을 따라가는 용기에 대해 말합니다.</p>
+          <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry">
+      <li><article class="entry" role="button" tabindex="0" data-work="walden" aria-label="월든 자세히 보기">
         <div class="idx">07</div>
         <div class="body">
           <p class="meta">1854 · 헨리 데이비드 소로 · 에세이</p>
           <h3>월든</h3>
           <p class="pitch">숲속 오두막에서 홀로 산 2년 2개월의 기록.</p>
           <p class="note-line">요즘처럼 바쁠 때 한 챕터씩 펴 읽기 좋습니다.</p>
+          <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
     </ol>
@@ -674,70 +652,77 @@ footer {
   <section class="panel" id="panel-movies" role="tabpanel" aria-labelledby="tab-movies" hidden>
     <div class="panel-head">
       <h2>영화</h2>
-      <p>보고 나면 누군가와 이야기하고 싶어지는 영화 일곱 편.</p>
+      <p>보고 나면 누군가와 이야기하고 싶어지는 영화 일곱 편. <b>카드를 누르면</b> 더 자세한 이야기가 열립니다.</p>
     </div>
     <ol class="entries">
-      <li><article class="entry">
+      <li><article class="entry" role="button" tabindex="0" data-work="spirited" aria-label="센과 치히로의 행방불명 자세히 보기">
         <div class="idx">01</div>
         <div class="body">
           <p class="meta">2001 · 미야자키 하야오 · 애니메이션</p>
           <h3>센과 치히로의 행방불명</h3>
           <p class="pitch">신들의 온천 마을에 빠진 소녀가 잃어버린 이름을 찾아내는 이야기.</p>
           <p class="note-line">지브리가 가장 사랑받는 이유가 다 들어 있습니다.</p>
+          <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry">
+      <li><article class="entry" role="button" tabindex="0" data-work="beautiful" aria-label="인생은 아름다워 자세히 보기">
         <div class="idx">02</div>
         <div class="body">
           <p class="meta">1997 · 로베르토 베니니 · 드라마</p>
           <h3>인생은 아름다워</h3>
           <p class="pitch">수용소에 끌려간 아버지가 아들에게 이 모든 게 게임이라고 말해 주는 이야기.</p>
           <p class="note-line">웃다가 마지막에 무너집니다.</p>
+          <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry">
+      <li><article class="entry" role="button" tabindex="0" data-work="shawshank" aria-label="쇼생크 탈출 자세히 보기">
         <div class="idx">03</div>
         <div class="body">
           <p class="meta">1994 · 프랭크 다라본트 · 드라마</p>
           <h3>쇼생크 탈출</h3>
           <p class="pitch">누명을 쓰고 감옥에 갇힌 은행원이 19년을 버텨 내는 이야기.</p>
           <p class="note-line">희망이 결국 제일 강한 무기라는 걸 보여 줍니다.</p>
+          <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry">
+      <li><article class="entry" role="button" tabindex="0" data-work="interstellar" aria-label="인터스텔라 자세히 보기">
         <div class="idx">04</div>
         <div class="body">
           <p class="meta">2014 · 크리스토퍼 놀란 · SF</p>
           <h3>인터스텔라</h3>
           <p class="pitch">인류를 구하려 떠난 아버지와 딸, 시간을 건넌 이야기.</p>
           <p class="note-line">사랑이 차원을 넘을 수 있다는 설정에 결국 눈물이 납니다.</p>
+          <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry">
+      <li><article class="entry" role="button" tabindex="0" data-work="truman" aria-label="트루먼 쇼 자세히 보기">
         <div class="idx">05</div>
         <div class="body">
           <p class="meta">1998 · 피터 위어 · 드라마 풍자</p>
           <h3>트루먼 쇼</h3>
           <p class="pitch">평생이 TV 쇼였던 남자가 자기 세상의 벽을 의심하기 시작하는 이야기.</p>
           <p class="note-line">진짜로 사는 게 뭔지 묻는 영화입니다.</p>
+          <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry">
+      <li><article class="entry" role="button" tabindex="0" data-work="deadpoets" aria-label="죽은 시인의 사회 자세히 보기">
         <div class="idx">06</div>
         <div class="body">
           <p class="meta">1989 · 피터 위어 · 드라마</p>
           <h3>죽은 시인의 사회</h3>
           <p class="pitch">기숙학교에 온 새 교사가 아이들에게 자기 목소리로 살라고 말해 주는 이야기.</p>
           <p class="note-line">'카르페 디엠' 그 자체인 영화.</p>
+          <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
-      <li><article class="entry">
+      <li><article class="entry" role="button" tabindex="0" data-work="budapest" aria-label="그랜드 부다페스트 호텔 자세히 보기">
         <div class="idx">07</div>
         <div class="body">
           <p class="meta">2014 · 웨스 앤더슨 · 코미디 드라마</p>
           <h3>그랜드 부다페스트 호텔</h3>
           <p class="pitch">화려한 호텔의 지배인과 로비 보이가 사라진 그림과 유산을 쫓는 이야기.</p>
           <p class="note-line">그림책 같은 화면, 그 안의 우정이 참 착합니다.</p>
+          <span class="more">자세히 보기 →</span>
         </div>
       </article></li>
     </ol>
@@ -790,6 +775,14 @@ footer {
     <div id="sheet-story"></div>
   </div>
   <div class="block">
+    <p class="block-title">시대적 배경</p>
+    <p id="sheet-era"></p>
+  </div>
+  <div class="block">
+    <p class="block-title">이 작품이 남기는 교훈</p>
+    <ul class="points" id="sheet-lessons"></ul>
+  </div>
+  <div class="block">
     <p class="block-title">추천 포인트</p>
     <ul class="points" id="sheet-points"></ul>
   </div>
@@ -798,13 +791,17 @@ footer {
     <p id="sheet-for"></p>
     <p class="quote" id="sheet-line"></p>
   </div>
+  <div class="block">
+    <p class="block-title">마지막으로, 왜 추천하는가</p>
+    <p id="sheet-why"></p>
+  </div>
 
   <div class="sheet-actions">
     <button class="btn" type="button" id="edit-open">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4l10-10-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg>
       내가 수정하기
     </button>
-    <a class="btn ghost" id="send-edit" href="prompt:추천 선반 사이트에서 수정한 게임 상세 내용을 사이트에 반영해 주세요">피클에게 반영 부탁</a>
+    <a class="btn ghost" id="send-edit" href="prompt:추천 선반 사이트에서 수정한 작품 상세 내용을 사이트에 반영해 주세요">피클에게 반영 부탁</a>
   </div>
   <p class="saved-note" id="saved-note" hidden></p>
 
@@ -812,8 +809,16 @@ footer {
     <div class="block">
       <p class="block-title">상세 내용 고치기</p>
       <div class="field">
-        <label for="e-story">이야기 (줄바꿈으로 문단 구분)</label>
+        <label for="e-story">이야기 (빈 줄로 문단 구분)</label>
         <textarea id="e-story" rows="6"></textarea>
+      </div>
+      <div class="field">
+        <label for="e-era">시대적 배경</label>
+        <textarea id="e-era" rows="3"></textarea>
+      </div>
+      <div class="field">
+        <label for="e-lessons">이 작품이 남기는 교훈 (한 줄에 하나)</label>
+        <textarea id="e-lessons" rows="4"></textarea>
       </div>
       <div class="field">
         <label for="e-points">추천 포인트 (한 줄에 하나)</label>
@@ -822,6 +827,10 @@ footer {
       <div class="field">
         <label for="e-for">이런 사람에게</label>
         <input id="e-for" maxlength="90">
+      </div>
+      <div class="field">
+        <label for="e-why">마지막으로, 왜 추천하는가</label>
+        <textarea id="e-why" rows="4"></textarea>
       </div>
       <div class="edit-row">
         <button class="btn ghost" type="button" id="edit-cancel">취소</button>
@@ -863,148 +872,527 @@ footer {
     if (savedTab && panels[savedTab]) selectTab(savedTab);
   } catch (e) {}
 
-  // ---- 스토리 게임 상세 ----
-  var GAMES = {
+  // ---- 스토리 게임 · 책 · 영화 상세 데이터 ----
+  var WORKS = {
     rdr2: {
       no: '01',
       title: '레드 데드 리뎀션 2',
       meta: '2018 · Rockstar Games · 액션 어드벤처',
       story: [
-        '1899년, 서부의 마지막 무법자들. 갱단 밴더린드의 일원인 아서 모건은 충성해 온 사람들과 세상이 함께 끝나 가고 있다는 걸 조금씩 깨닫습니다.',
-        '무너져 가는 갱에서 "좋은 사람이 되려면 지금 해야 한다"는 말을 남기고, 아서는 자기 식대로 속죄의 길을 걷습니다. 마지막까지 무엇을 지키고 누구에게 남겨질지를 고르는 이야기라서, 해 본 사람들이 엔딩을 두고 오래 이야기를 나눕니다.'
+        `1899년, 서부의 마지막 무법자들. 갱단 밴더린드의 일원인 아서 모건은 충성해 온 사람들과 세상이 함께 끝나 가고 있다는 걸 조금씩 깨닫습니다.`,
+        `무너져 가는 갱에서 “좋은 사람이 되려면 지금 해야 한다”는 말을 남기고, 아서는 자기 식대로 속죄의 길을 걷습니다. 마지막까지 무엇을 지키고 누구에게 남겨질지를 고르는 이야기라서, 해 본 사람들이 엔딩을 두고 오래 이야기를 나눕니다.`
+      ],
+      era: `1899년, 미국 서부 개척 시대의 끝. 철도와 전신이 깔리고 연방 정부와 산업 자본이 땅을 삼키면서, 자유롭게 말을 달리던 무법자들의 시대가 저물던 때입니다. 문명이 밀려오는 경계에서 마지막 갱단이 어떻게 흩어지는지, 그 시대의 마지막 풍경을 그대로 따라갑니다.`,
+      lessons: [
+        `충성은 사람이 아니라 옳은 일에 해야 한다는 것 — 갱이 무너질 때 아서가 마지막에 고르는 쪽이 그 답입니다`,
+        `좋은 사람이 되는 데는 늦지 않았다는 것. 아서의 마지막 말과 선택이 그걸 증명합니다`,
+        `한 사람의 삶은 남겨 준 것들로 기억된다는 것`
       ],
       points: [
-        '말을 돌보고 함께 걷는 사이에 정이 쌓이는, 게임에서 가장 유명한 서사시',
-        '작은 선택들이 아서의 마지막 장면을 바꿔 놓습니다',
-        '서부의 풍경 자체가 주인공 — 해 질 녘 말을 달리다 멈춰 서게 돼요'
+        `말을 돌보고 함께 걷는 사이에 정이 쌓이는, 게임에서 가장 유명한 서사시`,
+        `작은 선택들이 아서의 마지막 장면을 바꿔 놓습니다`,
+        `서부의 풍경 자체가 주인공 — 해 질 녘 말을 달리다 멈춰 서게 돼요`
       ],
-      forWhom: '영화보다 긴 이야기에 푹 잠기고 싶은 사람',
-      line: '한 사람이 자기 운명을 마주하는 마지막 장면이 오래 남습니다.'
+      forWhom: `영화보다 긴 이야기에 푹 잠기고 싶은 사람`,
+      line: `한 사람이 자기 운명을 마주하는 마지막 장면이 오래 남습니다.`,
+      why: `오픈 월드며 그래픽이며 시스템까지, 게임을 게임답게 만드는 모든 것이 완성도가 높은데도 결국 가장 오래 남는 건 아서 모건이라는 한 사람의 이야기입니다. 수십 시간을 함께 달리고 나면 마지막 장면에서 이상하게 눈시울이 뜨거워지실 거예요. 서사가 좋은 게임의 기준점처럼 이야기되는 작품입니다.`
     },
     witcher3: {
       no: '02',
       title: '더 위쳐 3: 와일드 헌트',
       meta: '2015 · CD 프로젝트 레드 · RPG',
       story: [
-        '전쟁으로 짓밟힌 대륙을 떠도는 괴물 사냥꾼 게롤트. 그는 잃어버린 양녀이자 예언의 아이인 시리를 찾아 길을 나서며, 촌스러운 마을 의뢰부터 왕국의 운명을 가르는 결정까지 마주합니다.',
-        '위쳐는 감정이 없도록 만들어진 존재지만, 이 게임은 그에게 매번 사람다운 선택을 요구합니다. 그리고 그 선택의 결과는 몇십 시간 뒤에 다른 모습으로 돌아옵니다.'
+        `전쟁으로 짓밟힌 대륙을 떠도는 괴물 사냥꾼 게롤트. 그는 잃어버린 양녀이자 예언의 아이인 시리를 찾아 길을 나서며, 촌스러운 마을 의뢰부터 왕국의 운명을 가르는 결정까지 마주합니다.`,
+        `위쳐는 감정이 없도록 만들어진 존재지만, 이 게임은 그에게 매번 사람다운 선택을 요구합니다. 그리고 그 선택의 결과는 몇십 시간 뒤에 다른 모습으로 돌아옵니다.`
+      ],
+      era: `원작은 폴란드 작가 안제이 사프코프스키의 판타지 소설입니다. 게임의 무대는 전쟁이 끝나 가는 북부 왕국들로, 닐프가드 제국이 북쪽을 삼키고 있어 괴물보다 사람이 더 무서운 세상입니다. 마법과 괴물이 있지만 권력과 편견, 차별의 문제는 우리가 사는 세상과 다르지 않습니다.`,
+      lessons: [
+        `정답 없는 선택을 해도 된다는 것 — 그리고 그 결과를 끝까지 안고 갈 수 있다는 것`,
+        `편견 없는 시선. 괴물 사냥꾼인 위쳐의 눈으로 세상의 차별을 바라봅니다`,
+        `괴물도 사람도, 알고 보면 다 사정이 있다는 것`
       ],
       points: [
-        '괴물을 베는 법보다 사람을 대하는 법을 배우는 RPG',
-        '정답 없는 선택의 무게를 끝까지 안고 가게 됩니다',
-        '세계관과 음악, 유머까지 완성도가 고르게 높습니다'
+        `괴물을 베는 법보다 사람을 대하는 법을 배우는 RPG`,
+        `정답 없는 선택의 무게를 끝까지 안고 가게 됩니다`,
+        `세계관과 음악, 유머까지 완성도가 고르게 높습니다`
       ],
-      forWhom: '정답 없는 선택을 오래 고민해 보고 싶은 사람',
-      line: '정답 없는 선택의 무게를 제대로 느끼게 합니다.'
+      forWhom: `정답 없는 선택을 오래 고민해 보고 싶은 사람`,
+      line: `정답 없는 선택의 무게를 제대로 느끼게 합니다.`,
+      why: `세계관·스토리·선택의 무게·음악까지 RPG의 거의 모든 것이 최고 수준으로 꼽히는 작품입니다. 무거운 이야기만 있는 게 아니라 유머와 풍자가 많아서 웃다가, 어느 순간 마음이 아픈 장면에서 멈춰 서게 됩니다. RPG를 처음 해 보시는 분께도 입문작으로 추천할 만큼 친절해요.`
     },
     tlou: {
       no: '03',
       title: '라스트 오브 어스',
       meta: '2013 · 너티 독 · 액션 어드벤처',
       story: [
-        '곰팡이 감염으로 문명이 무너진 미국. 밀수꾼 조엘은 면역을 가진 소녀 엘리를 국경 너머로 데려가 달라는 의뢰를 받고, 두 사람은 죽어 가는 도시를 가로지르며 서로를 의지하게 됩니다.',
-        '말수가 적은 두 사람이 대화와 침묵을 쌓아 가는 동안, 게임은 "사랑이 어디까지 이기적인 얼굴이 될 수 있는가"를 끝까지 밀어붙입니다. 마지막 선택은 친구들과 꼭 한 번 이야기하게 되는 유명한 결말입니다.'
+        `곰팡이 감염으로 문명이 무너진 미국. 밀수꾼 조엘은 면역을 가진 소녀 엘리를 국경 너머로 데려가 달라는 의뢰를 받고, 두 사람은 죽어 가는 도시를 가로지르며 서로를 의지하게 됩니다.`,
+        `말수가 적은 두 사람이 대화와 침묵을 쌓아 가는 동안, 게임은 “사랑이 어디까지 이기적인 얼굴이 될 수 있는가”를 끝까지 밀어붙입니다. 마지막 선택은 친구들과 꼭 한 번 이야기하게 되는 유명한 결말입니다.`
+      ],
+      era: `2013년 출시 당시 좀비 아포칼립스가 유행이었지만, 이 게임은 괴물보다 사람의 이야기에 집중했습니다. 정부의 통제 아래 사는 격리 구역과 법 바깥의 사람들, 생존을 위해 무엇이든 하는 무너진 사회의 미국을 그립니다.`,
+      lessons: [
+        `가장 사랑하는 사람을 위해 우리는 얼마나 이기적이 될 수 있는가`,
+        `상처는 서로에 대한 믿음과 시간으로만 조금씩 낫는다는 것`,
+        `사람은 틀에 갇힌 괴물이 아니라 각자 사정을 가진 사람이라는 것`
       ],
       points: [
-        '두 사람의 대화와 침묵이 관계를 하나씩 쌓아 갑니다',
-        '소리와 어둠을 이용한 긴장감이 아주 치밀합니다',
-        '엔딩을 두고 찬반이 갈리는 이야기의 힘'
+        `두 사람의 대화와 침묵이 관계를 하나씩 쌓아 갑니다`,
+        `소리와 어둠을 이용한 긴장감이 아주 치밀합니다`,
+        `엔딩을 두고 찬반이 갈리는 이야기의 힘`
       ],
-      forWhom: '조용히 사람 사이의 이야기를 따라가고 싶은 사람',
-      line: '사랑이 어떤 얼굴이 될 수 있는지 끝까지 밀어붙입니다.'
+      forWhom: `조용히 사람 사이의 이야기를 따라가고 싶은 사람`,
+      line: `사랑이 어떤 얼굴이 될 수 있는지 끝까지 밀어붙입니다.`,
+      why: `적은 대사로도 이렇게 큰 감정을 만들 수 있다는 걸 증명한 게임입니다. 조엘과 엘리의 관계가 시간이 지나며 쌓여 가는 것처럼, 플레이어의 마음도 같이 움직입니다. 엔딩이 유명한 이유는 게임이 끝난 뒤에도 친구와 이야기를 나누고 싶어지는 질문을 남기기 때문입니다.`
     },
     ghost: {
       no: '04',
       title: '고스트 오브 쓰시마',
       meta: '2020 · 서커 펀치 · 오픈 월드 액션',
       story: [
-        '1274년, 몽골군이 쓰시마 섬을 침공합니다. 마지막 사무라이 중 하나인 진 사카이는 가문의 명예를 지키는 정면 승부로는 이길 수 없다는 걸 알게 되고, 암살과 기습으로 적을 무찌릅니다.',
-        '사람들은 그를 "유령"이라 부르기 시작합니다. 사무라이의 길과 사람을 살리는 길 사이에서, 진은 자신이 어떤 사람이 되어야 하는지 계속 묻습니다.'
+        `1274년, 몽골군이 쓰시마 섬을 침공합니다. 마지막 사무라이 중 하나인 진 사카이는 가문의 명예를 지키는 정면 승부로는 이길 수 없다는 걸 알게 되고, 암살과 기습으로 적을 무찌릅니다.`,
+        `사람들은 그를 “유령”이라 부르기 시작합니다. 사무라이의 길과 사람을 살리는 길 사이에서, 진은 자신이 어떤 사람이 되어야 하는지 계속 묻습니다.`
+      ],
+      era: `1274년 몽골의 1차 일본 침공(분에이의 역)을 모티프로 한 가상 역사입니다. 압도적인 몽골군 앞에서 사무라이들의 정면 승부는 패배했고, 명예와 규율을 중시하던 봉건 사회의 가치관이 흔들리는 시기였습니다.`,
+      lessons: [
+        `옳은 것과 지키는 것은 다를 수 있다는 것 — 명예를 위해 모두가 죽는 게 아니라, 사람이 살기 위해 길을 바꿀 수 있습니다`,
+        `적을 이해하는 법. 진은 적군의 사람들을 겪으며 “적도 사람”이라는 걸 알게 됩니다`,
+        `사람을 살리는 일은 기록보다 오래 남는다는 것`
       ],
       points: [
-        '바람·풍경·칼바람 연출이 걸작 수준',
-        '명예와 생존이라는 오래된 주제를 영화처럼 풀어냅니다',
-        '도전 과제보다 풍경을 구경하는 시간이 즐거운 게임'
+        `바람·풍경·칼바람 연출이 걸작 수준`,
+        `명예와 생존이라는 오래된 주제를 영화처럼 풀어냅니다`,
+        `도전 과제보다 풍경을 구경하는 시간이 즐거운 게임`
       ],
-      forWhom: '사무라이·시대극을 영화처럼 즐기고 싶은 사람',
-      line: '바람과 풍경까지 이야기의 일부입니다.'
+      forWhom: `사무라이·시대극을 영화처럼 즐기고 싶은 사람`,
+      line: `바람과 풍경까지 이야기의 일부입니다.`,
+      why: `바람 한 줄기, 풀숲, 해 질 녘의 섬 — 풍경을 보는 것만으로도 여행을 간 것 같은 기분을 줍니다. 여기에 명예와 생존이라는 오래된 주제가 영화처럼 얹힙니다. 액션 게임을 평소 좋아하지 않아도, 일본 시대극을 좋아하신다면 꼭 해 보시길 권해요.`
     },
     disco: {
       no: '05',
       title: '디스코 엘리시움',
       meta: '2019 · ZA/UM · RPG 수사극',
       story: [
-        '기억을 전부 잃은 형사 해리 듀부아와 그의 머릿속 목소리들이, 작은 항구 도시 리바숄에서 벌어진 살인 사건을 수사합니다.',
-        '정치·예술·철학·역사가 뒤섞인 대화가 끝없이 오가고, 전투보다 대화와 관찰로 사건을 풉니다. 자신이 어떤 사람이었는지 모르는 형사가, 어떤 사람이 될지 고르는 이야기입니다.'
+        `기억을 전부 잃은 형사 해리 듀부아와 그의 머릿속 목소리들이, 작은 항구 도시 리바숄에서 벌어진 살인 사건을 수사합니다.`,
+        `정치·예술·철학·역사가 뒤섞인 대화가 끝없이 오가고, 전투보다 대화와 관찰로 사건을 풉니다. 자신이 어떤 사람이었는지 모르는 형사가, 어떤 사람이 될지 고르는 이야기입니다.`
+      ],
+      era: `어느 가상의 도시 리바숄. 수십 년 전의 전쟁과 혁명을 겪고, 노동자 계급의 거리와 자본이 들어온 항구가 뒤섞인 곳입니다. 1970년대 프랑스의 사회·정치·예술 담론이 대화에 가득 담겨 있고, 실제로 격동하는 동유럽을 살아낸 작가진이 만들었습니다.`,
+      lessons: [
+        `나는 내가 기억하는 것보다, 내가 고르는 것으로 정의된다는 것`,
+        `실패해도 괜찮다는 것 — 이 게임은 주사위에서 굴리는 것 같은 모든 것을 이야기로 만듭니다`,
+        `이상과 노동, 예술과 정치, 사랑을 우리 삶의 언어로 다시 생각해 보게 합니다`
       ],
       points: [
-        '스킬 24종이 각각 인격처럼 말을 거는 독특한 시스템',
-        '범죄 수사라기보다 인간 탐구에 가까운 글',
-        '실패도 이야기가 되는 자유로운 테이블탑 RPG 느낌'
+        `스킬 24종이 각각 인격처럼 말을 거는 독특한 시스템`,
+        `범죄 수사라기보다 인간 탐구에 가까운 글`,
+        `실패도 이야기가 되는 자유로운 테이블탑 RPG 느낌`
       ],
-      forWhom: '책 같은 긴 대사를 읽는 게 즐겁고, 유머와 철학을 같이 좋아하는 사람',
-      line: '웃기고 시적이고 정치적인 대사가 끝없이 쏟아집니다.'
+      forWhom: `책 같은 긴 대사를 읽는 게 즐겁고, 유머와 철학을 같이 좋아하는 사람`,
+      line: `웃기고 시적이고 정치적인 대사가 끝없이 쏟아집니다.`,
+      why: `게임으로 책을 읽는 기분을 처음 느끼게 하는 작품입니다. 정치와 예술과 우정과 상처에 대해 이만큼 다정하면서도 정확하게 말하는 게임은 드뭅니다. 글 읽는 걸 좋아하시거나 철학·정치·예술 이야기에 관심이 있으시다면 분명 좋아하실 거예요. 액션이 거의 없어서 오히려 진입장벽이 낮습니다.`
     },
     nier: {
       no: '06',
       title: '니어: 오토마타',
       meta: '2017 · 플래티넘게임즈 · 액션 RPG',
       story: [
-        '문명이 멸망한 뒤 지구를 되찾으려는 안드로이드 2B, 9S와 낡은 안드로이드 A2. 기계 생명체와 싸우는 임무를 수행하다 보면, 기계도 감정을 느끼고 상대도 사랑하고 슬퍼한다는 걸 알게 됩니다.',
-        '엔딩이 하나가 아니고, 두 번째 회차부터는 같은 사건을 다른 시점에서 다시 겪습니다. 그래서 마지막에 이르렀을 때는 처음 봤던 장면의 의미가 완전히 달라져 있습니다.'
+        `문명이 멸망한 뒤 지구를 되찾으려는 안드로이드 2B, 9S와 낡은 안드로이드 A2. 기계 생명체와 싸우는 임무를 수행하다 보면, 기계도 감정을 느끼고 상대도 사랑하고 슬퍼한다는 걸 알게 됩니다.`,
+        `엔딩이 하나가 아니고, 두 번째 회차부터는 같은 사건을 다른 시점에서 다시 겪습니다. 그래서 마지막에 이르렀을 때는 처음 봤던 장면의 의미가 완전히 달라져 있습니다.`
+      ],
+      era: `멸망 이후의 지구. 거대한 외계 생명체와 기계들이 지구를 차지했고, 인류는 달로 피신해 안드로이드를 보내 지구를 되찾으려 합니다. 전쟁의 명분과 “인간”의 정의가 뒤집히는 포스트 아포칼립스 세계를 배경으로 합니다.`,
+      lessons: [
+        `인간을 인간이게 하는 건 무엇인가 — 감정? 사랑? 선택? 이 게임은 끝까지 답을 주지 않고 우리에게 묻습니다`,
+        `적도 우리와 똑같이 사랑하고 슬퍼한다는 것`,
+        `삶의 의미는 주어지는 게 아니라, 고르면서 만들어 가는 것`
       ],
       points: [
-        '"인간이란 무엇인가"라는 질문을 엔딩까지 밀어붙입니다',
-        '여러 회차를 거쳐야 보이는 구조가 이 게임의 진심',
-        '음악이 감정의 절반을 맡는 수준작'
+        `“인간이란 무엇인가”라는 질문을 엔딩까지 밀어붙입니다`,
+        `여러 회차를 거쳐야 보이는 구조가 이 게임의 진심`,
+        `음악이 감정의 절반을 맡는 수준작`
       ],
-      forWhom: 'SF와 철학을 한 번에 제대로 맞고 싶은 사람',
-      line: "기계가 '인간이란 무엇인가'를 묻는 방식이 아주 묵직합니다."
+      forWhom: `SF와 철학을 한 번에 제대로 맞고 싶은 사람`,
+      line: `기계가 '인간이란 무엇인가'를 묻는 방식이 아주 묵직합니다.`,
+      why: `한 번 클리어했다고 끝이 아닌, 여러 회차를 거치며 처음 본 장면이 전혀 다른 의미가 되는 구조가 이 게임의 진심입니다. 음악은 게임을 다 잊어도 귀에 남고요. 다만 우울한 결말이 부담스러우신 분에겐 조금 무거울 수 있어요. 그 대신 한 번도 겪어 보지 못한 여운을 남깁니다.`
     },
     plague: {
       no: '07',
       title: '플레이그 테일: 이노센스',
       meta: '2019 · 아소보 스튜디오 · 어드벤처',
       story: [
-        '1348년, 흑사병이 휩쓴 중세 프랑스. 아미시아와 위미라는 남매가 감옥에서 탈출해, 쥐 떼와 역병 환자, 종교재판소의 추격을 피해 고향으로 향합니다.',
-        '두 아이는 말없이 서로를 지키고, 마지막 장면에서 게임 제목이 무슨 뜻이었는지 알게 됩니다. 잔혹한 시대를 그리면서도 남매 사이만은 끝까지 따뜻하게 남겨 둡니다.'
+        `1348년, 흑사병이 휩쓴 중세 프랑스. 아미시아와 위미라는 남매가 감옥에서 탈출해, 쥐 떼와 역병 환자, 종교재판소의 추격을 피해 고향으로 향합니다.`,
+        `두 아이는 말없이 서로를 지키고, 마지막 장면에서 게임 제목이 무슨 뜻이었는지 알게 됩니다. 잔혹한 시대를 그리면서도 남매 사이만은 끝까지 따뜻하게 남겨 둡니다.`
+      ],
+      era: `1348년, 유럽을 휩쓴 흑사병 시대의 프랑스. 쥐가 역병을 옮기고 사람들은 치료제 대신 종교와 미신에 기댔으며, 교회는 재판소를 통해 사람들의 공포를 지배했습니다. 남매의 여정은 그 시대의 공포와 믿음이 얼마나 잔혹하고 절실했는지를 보여 줍니다.`,
+      lessons: [
+        `공포는 사람을 괴물로 만든다는 것 — 역병보다 사람을 의심하는 이들이 더 잔인합니다`,
+        `가족은 큰 말이 아니라 작은 행동으로 서로를 지킨다는 것`,
+        `가장 어두운 시기에도 신뢰와 연민이 얼마나 중요한가`
       ],
       points: [
-        '남매의 감정을 대사 없이 행동과 표정으로 보여 줍니다',
-        '퍼즐과 잠행의 긴장감이 끝까지 이어집니다',
-        '중세 역병 시대를 그대로 담은 미술'
+        `남매의 감정을 대사 없이 행동과 표정으로 보여 줍니다`,
+        `퍼즐과 잠행의 긴장감이 끝까지 이어집니다`,
+        `중세 역병 시대를 그대로 담은 미술`
       ],
-      forWhom: '어둡고 잔혹하지만 따뜻한 동화를 좋아하는 사람',
-      line: '잔혹한데 이상하게 따뜻한 그림입니다.'
+      forWhom: `어둡고 잔혹하지만 따뜻한 동화를 좋아하는 사람`,
+      line: `잔혹한데 이상하게 따뜻한 그림입니다.`,
+      why: `남매가 말없이 서로를 부르고 지키는 장면들은 게임을 다 잊어도 남습니다. 중세 역병 시대를 다큐처럼 그린 미술과 사운드, 퍼즐의 긴장감이 잘 어울립니다. 잔인한 장면이 조금 있지만 그 안의 온기가 크기에 꼭 한 번 추천드려요. 시리즈의 첫 편이고 분량도 길지 않습니다.`
     },
     hollow: {
       no: '08',
       title: '할로우 나이트',
       meta: '2017 · 팀 체리 · 2D 액션 어드벤처',
       story: [
-        '벌레들의 왕국 할로네스트 아래에 있는, 이름도 잊힌 왕국의 폐허. 작은 기사는 잃어버린 것을 찾아 내려가며, 넘어진 왕국을 지배했던 "빛"과 왕의 실패를 하나씩 마주합니다.',
-        '대사는 거의 없고, 지도와 유물의 설명만으로 세상의 역사와 슬픔을 추리하게 됩니다. 마지막에 이르면 말없이 걸어온 길 전체가 하나의 이야기로 모입니다.'
+        `벌레들의 왕국 할로네스트 아래에 있는, 이름도 잊힌 왕국의 폐허. 작은 기사는 잃어버린 것을 찾아 내려가며, 넘어진 왕국을 지배했던 “빛”과 왕의 실패를 하나씩 마주합니다.`,
+        `대사는 거의 없고, 지도와 유물의 설명만으로 세상의 역사와 슬픔을 추리하게 됩니다. 마지막에 이르면 말없이 걸어온 길 전체가 하나의 이야기로 모입니다.`
+      ],
+      era: `무대는 벌레들의 왕국 “할로네스트” 아래의 폐허. 한때 번성했던 나라가 “빛”과 역병 같은 것들로 무너졌다는 설정만 유물 설명으로 전해집니다. 기억을 잃은 기사가 아래로 내려가며, 과거의 왕이 무언가를 막으려 했던 실패를 스스로 추리해 가게 됩니다.`,
+      lessons: [
+        `이야기는 말보다 설명되지 않는 조각들로 더 깊어질 수 있다는 것`,
+        `작은 생명의 희생 위에 세워진 기억에는 책임이 따른다는 것`,
+        `끝을 알고 나서 다시 돌아보면 첫 발걸음부터가 슬픔이었다는 것`
       ],
       points: [
-        '설명 없이도 매력적인 세계관과 예술',
-        '보스전·길찾기·탐험의 난이도가 제대로 된 액션',
-        '여러 엔딩과 진엔딩이 남겨 주는 여운'
+        `설명 없이도 매력적인 세계관과 예술`,
+        `보스전·길찾기·탐험의 난이도가 제대로 된 액션`,
+        `여러 엔딩과 진엔딩이 남겨 주는 여운`
       ],
-      forWhom: '도전의 보람, 그리고 조용히 무언가를 추리하는 재미를 좋아하는 사람',
-      line: '말이 거의 없는데도 세계의 슬픔이 다 느껴집니다.'
+      forWhom: `도전의 보람, 그리고 조용히 무언가를 추리하는 재미를 좋아하는 사람`,
+      line: `말이 거의 없는데도 세계의 슬픔이 다 느껴집니다.`,
+      why: `2D 액션의 손맛, 보스전 난이도, 조용히 묻어 나오는 세계관 — 이 셋이 한데 어울리는 완성도 높은 작품입니다. 말이 거의 없는 게 오히려 유물 설명을 읽고 스스로 이야기를 맞춰 보는 재미로 이어져요. 히든 엔딩까지 보고 나면 감정이 크게 남습니다.`
+    },
+
+    tears: {
+      no: '01',
+      title: '눈물을 마시는 새',
+      meta: '이영도 · 장편 판타지',
+      story: [
+        `천 년 전 마법으로 멸종한 종족들, 아라짓 왕국의 어린 왕자 케이건 드라카는 나가의 속임수로 영웅왕의 검을 훔치고, 나라가 무너지고 아내까지 잃은 뒤 나가를 사냥해 먹는 “나가 살육자”가 되어 긴 세월을 산다. 그러나 그의 진짜 이야기는 증오를 내려놓는 데서 시작됩니다.`,
+        `이영도의 《눈물을 마시는 새》는 멸종한 종족 나가·레켄·요선·인간의 이야기가 얽힌 대서사시로, 힘과 명예보다 “어떻게 살 것인가”를 묻는 작품입니다.`
+      ],
+      era: `2003년에 나온 한국 판타지의 기준작입니다. 세상이 저물어 가는 시대에 마지막 종족들이 어떻게 남는지를 그리며, 이후 한국 판타지의 지형을 바꾸었습니다.`,
+      lessons: [
+        `복수는 나를 살아 있게 해도 나를 살게 하지 못한다는 것`,
+        `이름이 곧 운명이 된다는 것 — 케이건 드라카는 멸종한 두 생물의 이름을 이어 붙인 말입니다`,
+        `증오를 내려놓는 일은 약함이 아니라 가장 어려운 선택이라는 것`
+      ],
+      points: [
+        `한국 판타지의 지형을 바꾼 문장과 세계관`,
+        `수많은 인물이 각자 사정을 가진 서사시`,
+        `천 년의 시간과 종족의 역사를 한 권으로`
+      ],
+      forWhom: `오래 남는 판타지 대서사시를 찾는 사람`,
+      line: `채널 첫 영상의 주인공이 태어난 책입니다.`,
+      why: `쉬운 책은 아니지만, 그것이 이 책의 매력입니다. 두꺼운 데다 낯선 종족 이름이 많아 처음에는 조금 어렵지만, 한 번 읽고 나면 다른 판타지가 얕아 보일 만큼 세계관과 문장이 다릅니다. 슈님 채널의 첫 영상이 바로 이 책에서 시작했으니, 채널의 뿌리를 알고 싶다면 먼저 읽어 보시길 권해요.`
+    },
+    demian: {
+      no: '02',
+      title: '데미안',
+      meta: '1919 · 헤르만 헤세 · 장편소설',
+      story: [
+        `어린 싱클레어는 밝은 세계와 어두운 세계 사이에서 흔들리는 유년을 보내고, 신비로운 소년 데미안을 만납니다. 데미안은 그에게 “알을 깨고 나오라”고 말합니다.`,
+        `싱클레어는 친구, 사랑, 전쟁을 거치며 자신 안의 어둠을 인정하고 자기 자신으로 살아가는 길을 찾아갑니다.`
+      ],
+      era: `1차 세계대전 직후, 전통적인 도덕과 교양 교육에 지친 유럽의 청년들에게 큰 울림을 준 작품입니다. 헤세는 전쟁을 겪은 시대에 “개인의 각성”을 이야기했습니다.`,
+      lessons: [
+        `자신 안의 어둠을 외면하지 않는 것이 진짜 성장이라는 것`,
+        `“알을 깨고 나오려는 새”는 새가 아니라 자아 — 나를 가두는 것은 바깥이 아니라 내 안의 타인이라는 것`,
+        `각성은 한 번이 아니라 계속되는 과정이라는 것`
+      ],
+      points: [
+        `청춘의 방황을 가장 아름답게 쓴 성장소설`,
+        `한 문장씩 밑줄 긋게 되는 문장들`,
+        `100년이 지나도 같은 질문을 던지는 고전`
+      ],
+      forWhom: `자신에 대해 다시 생각해 보고 싶은 사람`,
+      line: `"알을 깨고 나오려는 새" 그 문장으로 유명하죠.`,
+      why: `청춘이라서 읽는 책이 아니라, 어른이 되어 다시 읽어도 새롭게 와닿는 책입니다. 짧고 문장이 아름다워 하루나 이틀이면 읽지만, 그 문장들은 오래 남습니다. “나답게 산다는 게 뭐지” 하고 한 번쯤 물어 보신 분이라면 꼭 거쳐 갈 만한 책이에요.`
+    },
+    prince: {
+      no: '03',
+      title: '어린 왕자',
+      meta: '1943 · 생텍쥐페리 · 동화소설',
+      story: [
+        `사막에 불시착한 비행사가 별에서 온 어린 왕자를 만납니다. 어린 왕자는 자신의 별에 남은 장미, 여섯 개의 별에서 만난 어른들, 그리고 사막에서 만난 여우의 이야기를 들려줍니다.`,
+        `여우가 “길들여진다”는 말을 통해 사라진 것의 소중함을 깨닫고, 비행사는 마지막에 어린 왕자를 다시 보내며 그에게 별들을 선물로 남깁니다.`
+      ],
+      era: `2차 세계대전 중, 저자가 실제로 사하라 사막에 불시착했던 경험에서 태어났습니다. 세계가 전쟁과 공포에 잠식된 시기, 이 동화는 “보이지 않는 것으로도 볼 수 있다”는 순수한 감각을 내세웠습니다.`,
+      lessons: [
+        `가장 중요한 것은 눈에 보이지 않는다는 것`,
+        `“길들인다”는 것은 서로에게 유일해지는 일이라는 것`,
+        `어른이 되면서 절대 잃지 말아야 할 것은 무엇인가`
+      ],
+      points: [
+        `어릴 때와 어른이 되어 다시 읽을 때 다른 책`,
+        `깊은 철학이 아름다운 그림과 함께`,
+        `세계에서 가장 많이 읽힌 동화 중 하나`
+      ],
+      forWhom: `어른이 되어 다시 읽고 싶은 동화를 찾는 사람`,
+      line: `어른이 되어 다시 읽으면 처음과 다른 책입니다.`,
+      why: `얇아서 금방 읽히지만, 읽고 난 뒤의 여운은 오래갑니다. “가장 중요한 것은 눈에 보이지 않는다”는 그 문장이 어른이 되어서야 진짜로 이해되는 순간이 옵니다. 바쁜 하루 끝에 한 시간이면 읽을 수 있는 책이라, 선물로도 잘 어울려요.`
+    },
+    lightness: {
+      no: '04',
+      title: '참을 수 없는 존재의 가벼움',
+      meta: '1984 · 밀란 쿤데라 · 장편소설',
+      story: [
+        `프라하의 의사 토마스는 우연한 만남으로 웨이트리스 테레사와 사랑에 빠집니다. 사랑과 자유 사이에서 흔들리는 토마스, 남편에게 중심을 다 주고도 배신을 취미로 하는 사비나, 스위스로 망명한 뒤에도 운명에 끌려 돌아오는 테레사 — 네 사람이 가벼움과 무거움 사이에서 흔들립니다.`
+      ],
+      era: `1968년 프라하의 봄과 소련의 체코슬로바키아 침공을 배경으로, 자유를 잃은 사회에서 개인의 선택이 얼마나 가벼워지고 또 무거워지는지를 그립니다. 망명과 귀환, 혁명의 이상과 일상의 배신이 얽힙니다.`,
+      lessons: [
+        `인생은 처음 살아 봐서 언제나 첫 연습이라는 것`,
+        `가벼움(자유, 즐김)은 왜 때로 견디기 어려운 무거움으로 돌아오는가`,
+        `사랑은 선택이 아니라 운명처럼 우리를 덮치기도 한다는 것`
+      ],
+      points: [
+        `철학이 소설처럼 술술 읽히는 극소수의 책`,
+        `사랑과 정치, 예술을 하나의 이야기로 엮는 구성`,
+        `한 번도 읽지 않은 사람과 여러 번 읽은 사람이 이야기 나누기 좋은 책`
+      ],
+      forWhom: `사랑과 인생의 무게를 깊이 생각해 보고 싶은 사람`,
+      line: `삶의 무게를 철학처럼, 소설처럼 읽게 합니다.`,
+      why: `이름만 들으면 어렵게 느껴지지만, 막상 펼치면 사랑과 배신, 망명의 이야기가 흡인력 있게 펼쳐집니다. “인생은 언제나 처음이라”는 문장들이 생각할 거리를 던져 주고, 읽고 나면 삶의 사소한 선택들을 좀 더 다르게 보게 됩니다. 철학 입문용으로도 정말 좋은 책이에요.`
+    },
+    stranger: {
+      no: '05',
+      title: '이방인',
+      meta: '1942 · 알베르 카뮈 · 장편소설',
+      story: [
+        `알제의 평범한 사무원 뫼르소는 어느 날 해변에서 아랍인을 죽이고 맙니다. 재판에서 검사는 살인 자체보다, 그가 어머니의 장례식에서 울지 않았고 다음 날 여자와 데이트를 했다는 사실을 추궁합니다.`,
+        `뫼르소는 세상의 규칙과 틀에 맞지 않는 “이방인”으로 심판받습니다.`
+      ],
+      era: `2차 세계대전 중 프랑스령 알제리를 배경으로, 신 앞에서 부르주아 도덕이 흔들리던 시대에 카뮈가 쓴 “부조리” 문학을 대표하는 작품입니다. 의미를 강요하는 사회와 의미를 거부하는 개인의 충돌을 그립니다.`,
+      lessons: [
+        `세상은 우리가 기대하는 방식으로 정의를 내리지 않는다는 것`,
+        `진정성은 때로 체면과 어긋날 수 있다는 것`,
+        `인생의 부조리를 받아들이는 것도 하나의 자유라는 것`
+      ],
+      points: [
+        `“오늘, 엄마가 죽었다.”로 시작하는 압도적인 첫 문장`,
+        `부조리를 가장 담백하게 쓴 짧은 걸작`,
+        `문학의 고전 중 한 권`
+      ],
+      forWhom: `삶의 의미를 진지하게 고민해 본 사람`,
+      line: `"오늘, 엄마가 죽었다."로 시작하는 그 책입니다.`,
+      why: `두꺼운 철학책보다, 이 얇은 소설 한 권이 “부조리”라는 말을 훨씬 잘 이해하게 해 줍니다. 짧은 분량인데 읽고 나면 오래 멈춰 서게 되고, 카뮈의 《페스트》나 《시지프 신화》로 이어 읽기에도 좋아요. 인문·철학을 좋아하신다면 한 번은 꼭 거쳐 갈 책입니다.`
+    },
+    alchemist: {
+      no: '06',
+      title: '연금술사',
+      meta: '1988 · 파울로 코엘료 · 장편소설',
+      story: [
+        `스페인의 양치기 소년 산티아고는 반복되는 꿈에서 피라미드 근처에 보물이 묻혀 있다는 계시를 받습니다. 그는 양을 팔아 이집트로 떠나고, 사하라 사막과 오아시스, 연금술사를 만나며 “모든 것은 하나다”라는 우주의 언어를 배웁니다.`,
+        `그리고 보물이 있던 곳은 아주 가까운 곳이었다는 결말에 이릅니다.`
+      ],
+      era: `1988년 브라질의 작가 코엘료가 쓴 소설로, 전 세계 80개국에서 읽히며 “자기만의 전설”이라는 말을 널리 퍼뜨렸습니다. 20세기 말 영성과 자기계발의 흐름이 만든 대표작입니다.`,
+      lessons: [
+        `자기만의 전설을 수행하는 것 — 지금 하기로 결정하는 것이 그 시작이라는 것`,
+        `여행의 과정 자체가 보물이라는 것`,
+        `가장 가까운 곳에 있는 것을 알아보는 눈`
+      ],
+      points: [
+        `누구나 하루면 읽을 수 있는 우화`,
+        `마음을 다잡게 하는 문장들`,
+        `성경처럼 읽히는 세계적 베스트셀러`
+      ],
+      forWhom: `지금 무엇을 해야 할지 고민하는 사람`,
+      line: `'자기만의 전설'을 따라가는 용기에 대해 말합니다.`,
+      why: `문학적 깊이를 따지면 호불호가 있지만, “지금 내가 무엇을 하려는지”를 다시 깨우쳐 주는 힘이 있는 책입니다. 어렵지 않고 짧아서 힘든 시기에 펴 보기 좋아요. 슈님이 지금 새 채널을 꾸리고 있는 만큼, 자기만의 전설이라는 말이 꽤 의미 있게 다가올 거예요.`
+    },
+    walden: {
+      no: '07',
+      title: '월든',
+      meta: '1854 · 헨리 데이비드 소로 · 에세이',
+      story: [
+        `1845년, 소로는 매사추세츠의 월든 호숫가에 직접 오두막을 짓고 2년 2개월을 홀로 산다. 책은 땅을 갈고 빵을 굽고 사유하고 겨울 호수를 바라본 기록입니다.`,
+        `큰 사건은 없지만, 하루를 어떻게 살았는지가 그대로 담겨 있습니다.`
+      ],
+      era: `미국 동부 산업화 초기, 기차와 증기 기관이 세상을 빠르게 바꾸던 시기입니다. 소로는 이 속도를 거부하고 “덜 소비하고 더 생각하는 삶”을 통해 진정한 자유가 무엇인지 묻고자 했습니다.`,
+      lessons: [
+        `삶의 속도를 늦추면 보이는 것들이 있다는 것`,
+        `단순하게 산다는 것은 가난이 아니라 선택이라는 것`,
+        `성급함 없이 내 삶의 리듬을 찾는 용기`
+      ],
+      points: [
+        `계절의 흐름을 따라가는 아름다운 자연 묘사`,
+        `한 챕터씩 펴 읽기 좋은 문장들`,
+        `지금 쉼이 필요한 사람에게 꼭 맞는 고전`
+      ],
+      forWhom: `바쁜 하루를 잠시 멈추고 싶은 사람`,
+      line: `요즘처럼 바쁠 때 한 챕터씩 펴 읽기 좋습니다.`,
+      why: `소설처럼 처음부터 끝까지 읽으면 지루할 수 있지만, 에세이로 한 챕터씩 읽으면 정말 좋은 책입니다. 자연 묘사가 아름답고, “나는 왜 이렇게 바쁘게 사는가”라는 질문을 조용히 던져줍니다. 잠들기 전 몇 쪽씩 읽기에 딱 좋아요.`
+    },
+
+    spirited: {
+      no: '01',
+      title: '센과 치히로의 행방불명',
+      meta: '2001 · 미야자키 하야오 · 애니메이션',
+      story: [
+        `열 살 소녀 치히로는 이사 가는 길에 신들의 온천 마을에 잘못 들어갑니다. 부모는 돼지가 되고, 치히로는 이름을 빼앗기며 “센”이 됩니다.`,
+        `온천집에서 일하며 이름을 찾아 가고, 부모를 구하고, 하쿠의 진짜 이름을 되찾아 주는 여행을 합니다.`
+      ],
+      era: `2001년 일본, 버블 붕괴 후 잃어버린 것들에 대한 기억이 남아 있던 시기입니다. 미야자키의 어린 시절 체험이 담겨 있고, 제목 그대로 잃어버린 것과 기억에 대한 동화입니다.`
+      lessons: [
+        `이름을 잃으면 길을 잃는다는 것 — 정체성을 잃지 않는 법`,
+        `성장은 누군가의 보호 아래가 아니라, 스스로 일하며 책임지는 곳에서 시작된다는 것`,
+        `겉모습 때문에 사람을 판단하지 않는 것`
+      ],
+      points: [
+        `지브리 최고의 흥행작이자 세계적 애니메이션`,
+        `기묘하고 아름다운 신들의 세계`,
+        `어린이도 어른도 함께 볼 수 있는 작품`
+      ],
+      forWhom: `애니메이션을 막론하고 좋은 이야기를 좋아하는 사람`,
+      line: `지브리가 가장 사랑받는 이유가 다 들어 있습니다.`,
+      why: `처음부터 끝까지 상상력이 가득하고, 한 장면 한 장면이 완성도 높습니다. 어릴 때는 신기한 모험으로 보았던 세계가 어른이 되어 보면 일과 정체성에 대한 이야기로 다가옵니다. 지브리를 처음 보시거나 오랜만에 다시 보신다면 이것부터 추천드려요.`
+    },
+    beautiful: {
+      no: '02',
+      title: '인생은 아름다워',
+      meta: '1997 · 로베르토 베니니 · 드라마',
+      story: [
+        `유쾌한 남자 귀도는 사랑하는 도라와 결혼해 아들 조슈아를 얻습니다. 그러나 2차 대전 중 유대인이라는 이유로 아들과 함께 수용소에 끌려간다. 귀도는 아들을 지키려고 모든 것을 게임이라고 속이고, 끝까지 밝음을 잃지 않는다.`
+      ],
+      era: `2차 세계대전과 유대인 대학살(홀로코스트)을 배경으로 한 이탈리아 영화입니다. 흑역사를 정면으로 다루지 않고 코미디의 형식으로 우회해, 오히려 그 시대의 잔혹함과 인간의 존엄을 더 강하게 보여 줍니다.`,
+      lessons: [
+        `사랑은 공포 속에서도 아이를 지키는 방식으로 작동한다는 것`,
+        `웃음은 때로 가장 용감한 저항이라는 것`,
+        `인간의 존엄은 환경이 아니라 선택으로 지켜진다는 것`
+      ],
+      points: [
+        `웃다가 마지막에 무너지는 경험`,
+        `오스카 3관왕(남우주연상, 작품상 포함)`,
+        `한 번 본 사람은 다 기억하는 마지막 장면`
+      ],
+      forWhom: `울고 싶은 날, 따뜻한 영화를 찾는 사람`,
+      line: `웃다가 마지막에 무너집니다.`,
+      why: `전쟁 영화의 무거움을 코미디로 풀어낸 이 영화는 마지막 10분 동안 관객을 한꺼번에 무너뜨립니다. 아버지의 사랑이 얼마나 위대한지 이만큼 잘 표현한 영화는 드뭅니다. 슬픈 이야기이지만 보고 나면 이상하게 마음이 따뜻해지는 영화예요.`
+    },
+    shawshank: {
+      no: '03',
+      title: '쇼생크 탈출',
+      meta: '1994 · 프랭크 다라본트 · 드라마',
+      story: [
+        `은행원 앤디 듀프레인은 아내와 그 연인을 살해한 누명으로 쇼생크 교도소에 갇힙니다. 무대 밖으로는 절망뿐인 교도소에서 그는 성실함과 지혜로 동료들의 신뢰를 얻고, 희망을 잃지 않습니다.`,
+        `19년의 세월 끝에 그는 탈출을 감행합니다.`
+      ],
+      era: `1990년대 미국의 감옥과 제도화된 부패를 배경으로 한 이야기입니다. 감옥에 적응해 버린 인간(“제도화”)이란 무엇인가, 희망이란 어디까지 가능한가에 대한 질문을 담고 있습니다.`,
+      lessons: [
+        `희망은 절망보다 강하다는 것`,
+        `시간은 결국 진실과 정의 쪽으로 간다는 것`,
+        `자유의 가치는 잃은 뒤에야 온전히 보인다는 것`
+      ],
+      points: [
+        `IMDb가 오랫동안 1위에 둔 영화`,
+        `20년에 가깝게 쌓인 우정과 우정의 힘`,
+        `마지막 장면의 카타르시스가 전설적`
+      ],
+      forWhom: `힘든 시기에 다시 일어설 용기가 필요한 사람`,
+      line: `희망이 결국 제일 강한 무기라는 걸 보여 줍니다.`,
+      why: `이 영화는 쉽게 기쁨을 주는 영화는 아니지만, 끝까지 보고 나면 무언가를 다시 해낼 수 있을 것 같은 용기가 남습니다. 오래된 고전이지만 지금 봐도 전혀 낡지 않았고, 영화를 좋아한다면 반드시 한 번은 거쳐야 할 작품입니다.`
+    },
+    interstellar: {
+      no: '04',
+      title: '인터스텔라',
+      meta: '2014 · 크리스토퍼 놀란 · SF',
+      story: [
+        `식량이 부족해진 지구. 전직 조종사 쿠퍼는 인류의 마지막 희망이 담긴 우주 탐사에 딸 머피를 뒤로하고 떠납니다. 블랙홀과 웜홀을 지나며 시간의 흐름이 뒤틀리고, 아버지와 딸 사이에는 수십 년의 시간이 쌓입니다.`
+      ],
+      era: `2010년대 우주 SF의 고전들에 대한 오마주가 담긴 영화입니다. 양자 중력과 웜홀 같은 물리학을 바탕으로 하면서, 결국 “사랑”을 초월적인 힘으로 둡니다.`,
+      lessons: [
+        `사랑은 시간과 공간을 넘는다는 것`,
+        `인류의 생존을 위한 선택은 개인의 희생을 요구한다는 것`,
+        `시간은 누군가에게는 한순간, 누군가에게는 평생이라는 것`
+      ],
+      points: [
+        `스펙터클한 우주와 벌써 전설이 된 음악`,
+        `한스 짐머의 압도적인 사운드`,
+        `보고 나면 물리학을 찾아보게 되는 영화`
+      ],
+      forWhom: `SF와 가족의 이야기를 동시에 좋아하는 사람`,
+      line: `사랑이 차원을 넘을 수 있다는 설정에 결국 눈물이 납니다.`,
+      why: `우주 영화라고만 생각하시면 놓치는 게 많습니다. 바탕에는 아버지와 딸의 이야기가 있고, “시간”이라는 것이 우리에게 얼마나 소중한지를 가슴 깊이 남깁니다. 큰 화면에 어울리는 영화지만 스마트폰으로 봐도 감동은 그대로예요.`
+    },
+    truman: {
+      no: '05',
+      title: '트루먼 쇼',
+      meta: '1998 · 피터 위어 · 드라마 풍자',
+      story: [
+        `트루먼 버뱅크는 평범한 보험 회사원으로 살아갑니다. 그러나 그는 태어날 때부터 세계 최대 규모의 리얼리티 TV 쇼의 유일한 출연자입니다.`,
+        `아버지의 죽음에서, 다시 만난 첫사랑에서 조금씩 고향을 의심하던 그는 결국 세상의 벽 앞에 섭니다.`
+      ],
+      era: `1998년, 리얼리티 TV와 미디어가 이제 막 사람들의 삶을 장악하기 시작한 시기입니다. “보여지는 삶”과 “진짜 삶”이 무엇인지, 미디어가 세상을 어떻게 만드는지를 풍자합니다.`,
+      lessons: [
+        `내가 사는 세상이 누군가가 만든 것일 수 있다는 것 — 그런 삶도 진심으로 살아진다는 것`,
+        `진짜 자유는 문 뒤의 낯선 세계로 걸어 나가는 용기라는 것`,
+        `당신이 누구든 누군가는 보고 있다는 것`
+      ],
+      points: [
+        `짐 캐리의 인생 연기`,
+        `한 번 깨닫고 나면 영화를 다르게 보게 되는 설정`,
+        `1990년대 최고의 풍자 영화`
+      ],
+      forWhom: `지금 내 삶이 나의 것인지 돌아보고 싶은 사람`,
+      line: `진짜로 사는 게 뭔지 묻는 영화입니다.`,
+      why: `재미있는 코미디처럼 시작해 가슴을 뭉클하게 하는 영화로 나아갑니다. “트루먼”의 일상을 지켜보는 시청자들처럼, 우리도 알고 보면 누군가의 삶을 보고 있죠. “진짜로 사는 게 뭐지”라고 묻는 사람에게 꼭 권하고 싶은 영화예요.`
+    },
+    deadpoets: {
+      no: '06',
+      title: '죽은 시인의 사회',
+      meta: '1989 · 피터 위어 · 드라마',
+      story: [
+        `1959년, 전통과 명예를 중시하는 웰튼 기숙학교에 새 영어 교사 키팅이 옵니다. 그는 아이들에게 시를 낭송하고 “카르페 디엠(오늘을 살라)”을 가르칩니다.`,
+        `아이들은 비밀 모임 “죽은 시인의 사회”를 만들고, 각자 자기 목소리를 찾아갑니다.`
+      ],
+      era: `1950년대 미국의 보수적인 기숙학교를 배경으로, 부모와 권위의 기대에 억눌린 청춘을 그립니다. 규율과 순응의 시대에 “생각하는 법”과 “자기 삶을 사는 법”을 묻는 작품입니다.`,
+      lessons: [
+        `다른 사람의 기대대로 사는 것과 내가 원하는 삶 사이에서 고민한다는 것`,
+        `시와 예술은 삶을 더 살게 해 준다는 것`,
+        `카르페 디엠 — 지금 이 순간을 살라`
+      ],
+      points: [
+        `로빈 윌리엄스의 잊지 못할 연기`,
+        `교실과 문학을 다시 사랑하게 되는 영화`,
+        `“카르페 디엠”을 세상에 널리 퍼뜨린 영화`
+      ],
+      forWhom: `교사·학교의 기억, 그리고 꿈을 다시 만지고 싶은 사람`,
+      line: `'카르페 디엠' 그 자체인 영화.`,
+      why: `한 문장으로 요약하면 “카르페 디엠”입니다. 하지만 그 문장 뒤에 오는 슬픔과 사랑이 이 영화를 명작으로 만듭니다. 지금 무엇을 해야 할지 모르겠는 청춘이나, 다시 공부하고 싶은 분께 꼭 권해요.`
+    },
+    budapest: {
+      no: '07',
+      title: '그랜드 부다페스트 호텔',
+      meta: '2014 · 웨스 앤더슨 · 코미디 드라마',
+      story: [
+        `1930년대 유럽의 산을 배경으로 한 호화로운 호텔 그랜드 부다페스트. 완벽한 지배인 무슈 구스타브와 로비 보이 제로는 호텔의 단골 노부인의 유산 문제에 얽혀 그림을 훔치고, 유럽을 가로지르는 모험을 벌입니다.`
+      ],
+      era: `1930~60년대 유럽을 배경으로, 전쟁 전 화려했던 옛 유럽과 그 이후의 몰락을 동화처럼 그립니다. 실제로 나치 점령기의 풍자적 은유가 담겨 있습니다.`,
+      lessons: [
+        `문명이 무너져도 매너와 품위는 사람을 지켜 준다는 것`,
+        `우정은 신분과 나이를 뛰어넘는다는 것`,
+        `한 시대의 아름다움은 반드시 끝난다는 것 — 그래서 더 소중하다는 것`
+      ],
+      points: [
+        `색과 구도가 그림책 같은 웨스 앤더슨의 영상미`,
+        `따뜻하고 착한 유머`,
+        `한 장면 한 장면이 포스터 같은 영화`
+      ],
+      forWhom: `디자인도 영화도 아름다운 걸 함께 좋아하는 사람`,
+      line: `그림책 같은 화면, 그 안의 우정이 참 착합니다.`,
+      why: `영화의 화면 미학이 궁금하다면 이 영화가 좋은 예가 됩니다. 좌우 대칭 구도와 파스텔 색감이 인상적이고, 그 안의 이야기는 의외로 따뜻한 우정담입니다. 무섭거나 어려운 장면이 없고 음악까지 산뜻해서 아무 때나 편하게 볼 수 있는 영화예요.`
     }
   };
 
-  var EDIT_PREFIX = 'edit:game:';
+  var EDIT_PREFIX = 'edit:work:';
   var sheet = document.getElementById('sheet');
   var backdrop = document.getElementById('backdrop');
   var sheetNo = document.getElementById('sheet-no');
   var sheetTitle = document.getElementById('sheet-title');
   var sheetMeta = document.getElementById('sheet-meta');
   var sheetStory = document.getElementById('sheet-story');
+  var sheetEra = document.getElementById('sheet-era');
+  var sheetLessons = document.getElementById('sheet-lessons');
   var sheetPoints = document.getElementById('sheet-points');
   var sheetFor = document.getElementById('sheet-for');
   var sheetLine = document.getElementById('sheet-line');
+  var sheetWhy = document.getElementById('sheet-why');
   var savedNote = document.getElementById('saved-note');
   var editPanel = document.getElementById('edit-panel');
   var editOpen = document.getElementById('edit-open');
@@ -1012,18 +1400,23 @@ footer {
   var editCancel = document.getElementById('edit-cancel');
   var editReset = document.getElementById('edit-reset');
   var eStory = document.getElementById('e-story');
+  var eEra = document.getElementById('e-era');
+  var eLessons = document.getElementById('e-lessons');
   var ePoints = document.getElementById('e-points');
   var eFor = document.getElementById('e-for');
-  var sendEdit = document.getElementById('send-edit');
+  var eWhy = document.getElementById('e-why');
   var lastFocus = null;
   var currentId = null;
 
   function baseData(id) {
-    var g = GAMES[id];
+    var g = WORKS[id];
     return {
       story: g.story.slice(),
+      era: g.era,
+      lessons: g.lessons.slice(),
       points: g.points.slice(),
-      forWhom: g.forWhom
+      forWhom: g.forWhom,
+      why: g.why
     };
   }
 
@@ -1035,8 +1428,11 @@ footer {
         var v = JSON.parse(raw);
         if (v && typeof v === 'object') {
           if (Array.isArray(v.story)) base.story = v.story;
+          if (typeof v.era === 'string') base.era = v.era;
+          if (Array.isArray(v.lessons)) base.lessons = v.lessons;
           if (Array.isArray(v.points)) base.points = v.points;
           if (typeof v.forWhom === 'string') base.forWhom = v.forWhom;
+          if (typeof v.why === 'string') base.why = v.why;
           base.edited = true;
         }
       }
@@ -1049,7 +1445,7 @@ footer {
   }
 
   function renderSheet(id) {
-    var g = GAMES[id];
+    var g = WORKS[id];
     var d = loadData(id);
     sheetNo.textContent = g.no;
     sheetTitle.textContent = g.title;
@@ -1062,6 +1458,15 @@ footer {
       sheetStory.appendChild(p);
     });
 
+    sheetEra.textContent = d.era;
+
+    sheetLessons.textContent = '';
+    d.lessons.forEach(function (pt) {
+      var li = document.createElement('li');
+      li.textContent = pt;
+      sheetLessons.appendChild(li);
+    });
+
     sheetPoints.textContent = '';
     d.points.forEach(function (pt) {
       var li = document.createElement('li');
@@ -1071,6 +1476,7 @@ footer {
 
     sheetFor.textContent = d.forWhom;
     sheetLine.textContent = g.line;
+    sheetWhy.textContent = d.why;
 
     if (isEdited(id)) {
       savedNote.hidden = false;
@@ -1082,7 +1488,7 @@ footer {
   }
 
   function openSheet(id) {
-    if (!GAMES[id]) return;
+    if (!WORKS[id]) return;
     currentId = id;
     lastFocus = document.activeElement;
     editPanel.hidden = true;
@@ -1105,8 +1511,11 @@ footer {
   function openEdit() {
     var d = loadData(currentId);
     eStory.value = d.story.join('\n\n');
+    eEra.value = d.era;
+    eLessons.value = d.lessons.join('\n');
     ePoints.value = d.points.join('\n');
     eFor.value = d.forWhom;
+    eWhy.value = d.why;
     editPanel.hidden = false;
     editPanel.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     eStory.focus();
@@ -1115,21 +1524,29 @@ footer {
   function saveEdit() {
     if (!currentId) return;
     var story = eStory.value.split(/\n\s*\n/).map(function (s) { return s.trim(); }).filter(Boolean);
+    var era = eEra.value.trim();
+    var lessons = eLessons.value.split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
     var points = ePoints.value.split('\n').map(function (s) { return s.trim(); }).filter(Boolean);
     var forWhom = eFor.value.trim();
+    var why = eWhy.value.trim();
     var base = baseData(currentId);
-    // Only keep what differs from the original, so untouched entries stay unedited.
     var same = JSON.stringify(story) === JSON.stringify(base.story) &&
+               era === base.era &&
+               JSON.stringify(lessons) === JSON.stringify(base.lessons) &&
                JSON.stringify(points) === JSON.stringify(base.points) &&
-               forWhom === base.forWhom;
+               forWhom === base.forWhom &&
+               why === base.why;
     try {
-      if (same || (!story.length && !points.length && !forWhom)) {
+      if (same) {
         localStorage.removeItem(EDIT_PREFIX + currentId);
       } else {
         localStorage.setItem(EDIT_PREFIX + currentId, JSON.stringify({
           story: story.length ? story : base.story,
+          era: era || base.era,
+          lessons: lessons.length ? lessons : base.lessons,
           points: points.length ? points : base.points,
-          forWhom: forWhom || base.forWhom
+          forWhom: forWhom || base.forWhom,
+          why: why || base.why
         }));
       }
     } catch (e) {}
@@ -1144,13 +1561,12 @@ footer {
     renderSheet(currentId);
   }
 
-  // entry taps
-  document.querySelectorAll('.entry[data-game]').forEach(function (el) {
-    el.addEventListener('click', function () { openSheet(el.getAttribute('data-game')); });
+  document.querySelectorAll('.entry[data-work]').forEach(function (el) {
+    el.addEventListener('click', function () { openSheet(el.getAttribute('data-work')); });
     el.addEventListener('keydown', function (ev) {
       if (ev.key === 'Enter' || ev.key === ' ') {
         ev.preventDefault();
-        openSheet(el.getAttribute('data-game'));
+        openSheet(el.getAttribute('data-work'));
       }
     });
   });
