@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seewoochung-lang.github.io/starlight-storyroom/sitemap.xml
+Sitemap: https://starlight-storyroom.github.io/sitemap.xml
